@@ -1,0 +1,1 @@
+[Introduction and Q1 Q2 ](https://youtu.be/mCn2tyUbSoM)
